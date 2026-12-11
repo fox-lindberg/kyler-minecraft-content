@@ -37,6 +37,14 @@
   "projects": [
     {
       "title": "Welcome chat!",
+      "tag": "blog",
+      "status": "Active?",
+      "description": "Me welcoming new peeps in xD",
+      "href": "/blog/welcome/",
+      "linkLabel": "Learn more... Yes dig in more..."
+    },
+    {
+      "title": "Welcome chat!",
       "tag": "Minecraft",
       "status": "Active, much so.",
       "description": "Me welcoming people to my new blog. Yayyy :D",
