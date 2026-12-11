@@ -50,14 +50,6 @@
       "description": "Me welcoming people to my new blog. Yayyy :D",
       "href": "/blog/survival-world-notes/",
       "linkLabel": "World's best opening."
-    },
-    {
-      "title": "Redstone & Datapack Lab",
-      "tag": "Tinkering",
-      "status": "Ongoing",
-      "description": "Small quality-of-life datapacks, compact piston doors, and sorting system blueprints.",
-      "href": "/projects/",
-      "linkLabel": "See details"
     }
   ],
   "links": [
