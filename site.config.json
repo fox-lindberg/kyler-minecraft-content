@@ -1,0 +1,77 @@
+{
+  "title": "kyler-minecraft.com",
+  "tagline": "Kyler's corner of the internet :3",
+  "description": "A cozy personal website, devlog, and Minecraft notebook by Kyler — hosted on a free Cloudflare Worker.",
+  "domain": "https://kyler-minecraft.com",
+  "author": {
+    "name": "Kyler",
+    "handle": "@kyler",
+    "bio": "Builder of blocky worlds, tinkerer with code, and appreciator of free Cloudflare Workers :3",
+    "location": "Overworld / Edge Network"
+  },
+  "minecraftServer": {
+    "enabled": true,
+    "label": "Java Server",
+    "address": "play.kyler-minecraft.com",
+    "version": "1.21.x",
+    "note": "Whitelisted survival & redstone experiments — ask me for an invite!"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Projects",
+      "href": "/projects/"
+    },
+    {
+      "label": "RSS",
+      "href": "/rss.xml"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Forever Survival World",
+      "tag": "Minecraft",
+      "status": "Active",
+      "description": "Long-term survival world with automatic farms, nether hub tunnels, and way too many chest monsters.",
+      "href": "/blog/survival-world-notes/",
+      "linkLabel": "View world notes"
+    },
+    {
+      "title": "Redstone & Datapack Lab",
+      "tag": "Tinkering",
+      "status": "Ongoing",
+      "description": "Small quality-of-life datapacks, compact piston doors, and sorting system blueprints.",
+      "href": "/projects/",
+      "linkLabel": "See details"
+    }
+  ],
+  "links": [
+    {
+      "label": "Blog",
+      "href": "/blog/",
+      "note": "Thoughts, devlogs & MC notes"
+    },
+    {
+      "label": "Projects",
+      "href": "/projects/",
+      "note": "Worlds, packs & web stuff"
+    },
+    {
+      "label": "RSS Feed",
+      "href": "/rss.xml",
+      "note": "Subscribe in any feed reader"
+    },
+    {
+      "label": "Admin",
+      "href": "/admin",
+      "note": "Edit posts, settings & images"
+    }
+  ]
+}
