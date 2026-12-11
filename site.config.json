@@ -36,11 +36,11 @@
   ],
   "projects": [
     {
-      "title": "Forever Survival World",
-      "tag": "Minecraft",
+      "title": "Welcome",
+      "tag": "Blog",
       "status": "Active",
       "description": "Long-term survival world with automatic farms, nether hub tunnels, and way too many chest monsters.",
-      "href": "/blog/survival-world-notes/",
+      "href": "/blog/welcome/",
       "linkLabel": "View world notes"
     },
     {
