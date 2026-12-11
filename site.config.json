@@ -36,12 +36,12 @@
   ],
   "projects": [
     {
-      "title": "Welcome",
-      "tag": "Blog",
-      "status": "Active",
-      "description": "Long-term survival world with automatic farms, nether hub tunnels, and way too many chest monsters.",
-      "href": "/blog/welcome/",
-      "linkLabel": "View world notes"
+      "title": "Welcome chat!",
+      "tag": "Minecraft",
+      "status": "Active, much so.",
+      "description": "Me welcoming people to my new blog. Yayyy :D",
+      "href": "/blog/survival-world-notes/",
+      "linkLabel": "World's best opening."
     },
     {
       "title": "Redstone & Datapack Lab",
